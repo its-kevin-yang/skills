@@ -1,0 +1,16 @@
+{
+  "maker": "Seeed project approximation, manufacturer unverified",
+  "mpn": "CQ-TB1ZP21",
+  "revision": "CH32X035 R3 geometry",
+  "size_mm": [
+    3.28,
+    2.5,
+    1.5
+  ],
+  "origin": "Local footprint center, mounting surface at 0, axes as assembled on R3. Override placement rotation to [0,0,0] on this board only.",
+  "source": "CH32X035 R3 user project model. Confirm same mechanism, drawing, pins and origin before reuse.",
+  "license": "Project reference only. Verify rights before redistribution.",
+  "reference": "K1",
+  "sha256": "51220f4ad68bc220fb205a6b9f8b448bfb06ec9f42cb166d0f3f514b0ec94b59",
+  "file": "K1.step"
+}

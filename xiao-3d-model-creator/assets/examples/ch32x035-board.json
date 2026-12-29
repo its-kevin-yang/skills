@@ -1,0 +1,54 @@
+{
+  "rotation_deg": 90,
+  "origin_mm": [
+    148.25515,
+    -105.1836
+  ],
+  "thickness": 1.2,
+  "skin": 0.01,
+  "plate": 0.025,
+  "ink": 0.006,
+  "colors": {
+    "mask": "242328",
+    "core": "80664A",
+    "pads": "E9B861",
+    "barrel": "B87E39",
+    "silk": "F9F9F7"
+  },
+  "drills": [
+    {
+      "file": "*.drl",
+      "ignore_mm": [
+        0.203
+      ],
+      "check_mm": [
+        0.7,
+        0.95
+      ],
+      "kicad_mixed": true
+    }
+  ],
+  "expected": {
+    "checked_holes": 28,
+    "outline_mm": [
+      17.78,
+      20.955
+    ],
+    "F": 190,
+    "B": 36
+  },
+  "notes": "For CH32X035 V1.00 only. PCB1 1.2 vs stack 1.6. Verify production sample. The 0.700 NPTH shares the plated diameter. Respect AperFunction.",
+  "parts": [],
+  "files_sha256": {
+    "XIAO CH32X035_V1.00-B_Mask.gbr": "7100fc6bd767091bc5f1dca225c7fea63cbde89e3deea439413d8129f2855e57",
+    "XIAO CH32X035_V1.00-B_Cu.gbr": "2020b9e7e52fb88e42eec3b93d1dfb083c262c8f7ea823a2fe13d1ebdb0a86d3",
+    "XIAO CH32X035_V1.00-B_Silkscreen.gbr": "47d1b8855aec46cac0ba89496dada6e27481b85254d1627dd7a500f060ec3db5",
+    "XIAO CH32X035_V1.00-F_Silkscreen.gbr": "20d88b01470887214111515c009fdcaf1d239e838f9d920e62e611e3a05cdc0c",
+    "XIAO CH32X035_V1.00-B_Paste.gbr": "fc5ab262d56e6648bc72e3cacc9745827c17fc9c08e14255d96b1e2f35e5b28e",
+    "XIAO CH32X035_V1.00-F_Cu.gbr": "b7f030e2b541ce7f028c5c4a68ede6ae89a69e10cf54b1cd7399a5dc25199e88",
+    "XIAO CH32X035_V1.00.drl": "79226af8b99eef64dcc3554b667354f53cc9f69547fc6b4e9674dfbcd911822c",
+    "XIAO CH32X035_V1.00-Edge_Cuts.gbr": "a5758a44c6ef50f215b2ed601ed0163aa3895520136ef0a837b181230bcf98ca",
+    "XIAO CH32X035_V1.00-F_Paste.gbr": "d25e2aeb1d98ab935b0fa867320db0ea8a66fb98cc7eecffefb61d3202ade82d",
+    "XIAO CH32X035_V1.00-F_Mask.gbr": "5f102abc80be52ed0370e5f9b4f2b88c4e21c9da52edadab951d90a3f47a1898"
+  }
+}

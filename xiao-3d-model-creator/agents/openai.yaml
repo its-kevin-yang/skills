@@ -1,0 +1,4 @@
+interface:
+  display_name: "XIAO 3D 模组建模"
+  short_description: "验证 XIAO 模组装配，导出一份高精度 STEP 和一张 45° 斜视 PNG"
+  default_prompt: "使用 $xiao-3d-model-creator 建立并验证一份高精度彩色 STEP，文件名为产品名加 _3D.step，并导出同名顺时针旋转 45° 后倾 45° 的 PNG。"

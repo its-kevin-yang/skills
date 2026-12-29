@@ -1,0 +1,5 @@
+numpy
+Pillow
+cadquery-ocp-novtk==8.0.1.1.0
+gerbonara==1.6.3
+shapely>=2.1

@@ -1,0 +1,4 @@
+interface:
+  display_name: "XIAO 产品短视频"
+  short_description: "用 Blender 制作 XIAO 产品旋转、爆炸拆解及应用短片，先预览再精渲"
+  default_prompt: "使用 $xiao-product-video 为这个模组设计分镜并生成带音乐的英文竖版预览。"

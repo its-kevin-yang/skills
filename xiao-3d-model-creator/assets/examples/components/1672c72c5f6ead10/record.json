@@ -1,0 +1,16 @@
+{
+  "maker": "Seeed project approximation, manufacturer unverified",
+  "mpn": "USB-31C-F-16P-L7.35",
+  "revision": "CH32X035 R3 geometry",
+  "size_mm": [
+    8.96,
+    7.81,
+    4.37
+  ],
+  "origin": "Local footprint center, mounting surface at 0, axes as assembled on R3. Override placement rotation to [0,0,0] on this board only.",
+  "source": "CH32X035 R3 user project model. Confirm same mechanism, drawing, pins and origin before reuse.",
+  "license": "Project reference only. Verify rights before redistribution.",
+  "reference": "USB1",
+  "sha256": "6f6e2be795678f4381b9fba4d1f5fee4b592832d2695d1bbfb6fe475d7fb627d",
+  "file": "USB1.step"
+}

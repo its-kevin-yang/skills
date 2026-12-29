@@ -1,0 +1,7 @@
+{
+ "fps":30, "seconds":18.4, "resolution":[1080,1920],
+ "explode_fraction":[0.15,0.23,0.34,0.52],
+ "overrides":{},
+ "titles":[],
+ "end_s":16.0, "name":"", "offer":"", "logo":false
+}

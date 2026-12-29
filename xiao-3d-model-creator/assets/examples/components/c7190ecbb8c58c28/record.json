@@ -1,0 +1,16 @@
+{
+  "maker": "Seeed project approximation, manufacturer unverified",
+  "mpn": "WS2812B-2020-V6",
+  "revision": "CH32X035 R3 geometry",
+  "size_mm": [
+    2.2,
+    2.0,
+    0.8
+  ],
+  "origin": "Local footprint center, mounting surface at 0, axes as assembled on R3. Override placement rotation to [0,0,0] on this board only.",
+  "source": "CH32X035 R3 user project model. Confirm same mechanism, drawing, pins and origin before reuse.",
+  "license": "Project reference only. Verify rights before redistribution.",
+  "reference": "LED1",
+  "sha256": "62b7a0b20b2785fb9ddc7f2091e01a2dc5a580cfe6b8ea82fad249764031a876",
+  "file": "LED1.step"
+}
